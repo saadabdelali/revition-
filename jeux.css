@@ -1,0 +1,83 @@
+
+    body {
+      font-family: "Tahoma", Arial, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .game {
+      width: 90vw;
+      max-width: 700px;
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+    }
+    .header {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .stat {
+      background: #1f2937;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-weight: bold;
+    }
+    .controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    button {
+      background: #2563eb;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:disabled {
+      background: #334155;
+      cursor: not-allowed;
+    }
+    .arena {
+      position: relative;
+      background: #0b1020;
+      border: 1px dashed #374151;
+      border-radius: 10px;
+      height: 380px;
+      overflow: hidden;
+    }
+    .target {
+      position: absolute;
+      width: 70px;
+      height: 70px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #f59e0b, #ef4444);
+      box-shadow: 0 8px 18px rgba(239,68,68,0.35);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: bold;
+      user-select: none;
+      transition: transform 80ms ease;
+    }
+    .target:active {
+      transform: scale(0.95);
+    }
+    .message {
+      margin-top: 10px;
+      min-height: 28px;
+      color: #f8fafc;
+      font-weight: bold;
+    }
+  

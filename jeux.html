@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>لعبة امسك المربع</title>
+  <link rel="stylesheet" href="jeux.css">
+</head>
+<body>
+  <div class="game">
+    <div class="header">
+      <div class="stat">النقاط: <span id="score">0</span></div>
+      <div class="stat">الوقت: <span id="time">30</span> ثانية</div>
+      <div class="controls">
+        <button id="startBtn">ابدأ</button>
+        <button id="resetBtn" disabled>إعادة</button>
+      </div>
+    </div>
+
+    <div class="arena" id="arena" aria-label="ساحة اللعب">
+      <div class="arena" id="arena" aria-label="ساحة اللعب"></div>
+      <div class="target" id="target" style="top: 150px; left: 150px;">Catch me
+</div>
+    </div>
+
+    <div class="message" id="message"></div>
+  </div>
+
+  <script src="jeux.js"></script>
+</body>
+</html>
